@@ -1,222 +1,262 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>S.Susmitha | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Susmitha Sugumar | AI & Data Science Portfolio</title>
+    <!-- Google Fonts + Font Awesome + AOS -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body>
+
+    <!-- Custom cursor elements -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Navigation -->
     <nav class="navbar">
-        <div class="logo">Susmitha</div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home">SUSMITHA<span> SUGUMAR</span></a>
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
         </div>
     </nav>
 
-    <main>
-        <!-- Home Section -->
-        <section id="home" class="home section fade-in">
-            <div class="container">
-                <p class="greeting">Hi, my name is</p>
-                <h1 class="name">S. Susmitha.</h1>
-                <h2 class="title">AI & Data Science Student</h2>
-                <p class="summary">I am a dedicated Pre-Final year student at Nadar Saraswathi College of Engineering
-                    and Technology, specializing in Artificial Intelligence and Data Science.</p>
-                <a href="#about" class="btn">Discover More</a>
-                <a href="#contact" class="btn btn-primary" style="margin-left: 15px;">Get In Touch</a>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="hero-badge">AI & Data Science Engineer</div>
+            <h1>Susmitha Sugumar</h1>
+            <div class="typed-wrapper">
+                <span class="static-text">Building intelligent </span>
+                <span class="typed-text"></span>
+                <span class="cursor blink">|</span>
             </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="about section fade-in">
-            <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <p>I am an honest and a dedicated student, currently doing my Pre Final year in Artificial
-                        Intelligence and Data Science with 8.58 CGPA up to 4th semester at Nadar Saraswathi College of
-                        Engineering and Technology, Theni.</p>
-                    <p>I have good knowledge in Data Science Analysis, Excel, Django, and SQL. I also have good
-                        communication, leadership and problem-solving skills.</p>
-                </div>
+            <p>Experienced leader with strong background in guiding teams, managing complex projects, and achieving strategic objectives. Excels in developing efficient processes, ensuring high standards, and aligning efforts with organizational goals.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Get in touch <i class="fas fa-arrow-right"></i></a>
+                <a href="https://github.com/AIwithSusmitha" target="_blank" class="btn-outline"><i class="fab fa-github"></i> GitHub</a>
             </div>
-        </section>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
 
-        <!-- Skills Section -->
-        <section id="skills" class="skills section fade-in">
-            <div class="container">
-                <h2 class="section-title">Skills</h2>
-                <div class="skills-container">
-                    <div class="skill-category">
-                        <h3>Technical Skills</h3>
-                        <ul class="skill-list">
-                            <li><i class="fab fa-html5"></i> Front-end (HTML, CSS)</li>
-                            <li><i class="fab fa-python"></i> Django</li>
-                            <li><i class="fas fa-database"></i> SQL</li>
-                            <li><i class="fas fa-chart-bar"></i> Data Science Analysis</li>
-                            <li><i class="fas fa-file-excel"></i> Excel</li>
-                            <li><i class="fas fa-chart-pie"></i> Power BI</li>
-                        </ul>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-right">
+                <h2>Professional Summary</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right" data-aos-delay="100">
+                    <p>Experienced leader with strong background in guiding teams, managing complex projects, and achieving strategic objectives. Excels in developing efficient processes, ensuring high standards, and aligning efforts with organizational goals. Known for collaborative approach and commitment to excellence.</p>
+                    <div class="personal-info">
+                        <div class="info-item"><i class="fas fa-map-marker-alt"></i> Bodinayakanur, Theni</div>
+                        <div class="info-item"><i class="fas fa-phone-alt"></i> 9043887060</div>
+                        <div class="info-item"><i class="fas fa-envelope"></i> susmithasugumar05@gmail.com</div>
                     </div>
-                    <div class="skill-category">
-                        <h3>Soft Skills</h3>
-                        <ul class="skill-list">
-                            <li><i class="fas fa-check"></i> Proven ability to lead and motivate</li>
-                            <li><i class="fas fa-users"></i> Public speaking & appropriate language</li>
-                            <li><i class="fas fa-lightbulb"></i> Problem-solving</li>
-                            <li><i class="fas fa-comments"></i> Excellent in verbal & written communication</li>
-                            <li><i class="fas fa-briefcase"></i> Doing work without continuous guidance</li>
-                            <li><i class="fas fa-heart"></i> Paying attention to people’s needs & feelings</li>
-                        </ul>
+                    <div class="social-links">
+                        <a href="https://github.com/AIwithSusmitha" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/susmithasugumar" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://aiwithsusmitha.github.io/Portfolio/" target="_blank"><i class="fas fa-globe"></i></a>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="projects section fade-in">
-            <div class="container">
-                <h2 class="section-title">Projects</h2>
-                <div class="project-grid">
-                    <div class="project-card">
-                        <div class="project-content">
-                            <div class="project-icon"><i class="fas fa-users-cog"></i></div>
-                            <h3>Employee Management System</h3>
-                            <p>A comprehensive system to manage employee databases, attendance, and administrative
-                                records.</p>
-                            <div class="project-tags">
-                                <span>Full Stack Development</span>
-                            </div>
-                        </div>
+                <div class="about-stats" data-aos="fade-left" data-aos-delay="200">
+                    <div class="stat-card">
+                        <h3>B.Tech AI & DS</h3>
+                        <p>Expected 2027 · CGPA 8.58</p>
                     </div>
-                    <div class="project-card">
-                        <div class="project-content">
-                            <div class="project-icon"><i class="fas fa-film"></i></div>
-                            <h3>Movie Recommendation System</h3>
-                            <p>An intelligent machine learning model that recommends movies based on patterns and
-                                analytical data.</p>
-                            <div class="project-tags">
-                                <span>Machine Learning</span>
-                            </div>
-                        </div>
+                    <div class="stat-card">
+                        <h3>Higher Secondary</h3>
+                        <p>94.5% · Academic Excellence</p>
                     </div>
-                    <div class="project-card">
-                        <div class="project-content">
-                            <div class="project-icon"><i class="fas fa-laptop-code"></i></div>
-                            <h3>Intern Hackathon Tracker</h3>
-                            <p>A platform developed to track, manage, and evaluate hackathon submissions and events
-                                internally.</p>
-                            <div class="project-tags">
-                                <span>Full Stack Development</span>
-                            </div>
-                        </div>
+                    <div class="stat-card">
+                        <h3>Certifications</h3>
+                        <p>IBM · ServiceNow · LinkedIn</p>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Education Section -->
-        <section id="education" class="education section fade-in">
-            <div class="container">
-                <h2 class="section-title">Education & Achievements</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <h3>B-Tech in AI & DS</h3>
-                            <h4>Nadar Saraswathi College of Engineering and Technology, Theni</h4>
-                            <p>Pre-Final Year | CGPA: 8.58 (up to 4th semester)</p>
-                            <ul>
-                                <li>Secured second position in academics in my department for the 1st and 2nd semesters
-                                    in Anna University examinations.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <h3>12th Grade</h3>
-                            <p>Completed 12th with 94.5%</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <h3>10th Grade</h3>
-                            <p>Completed 10th with pass result</p>
-                        </div>
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header" data-aos="fade-left">
+                <h2>Experience & Education</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
+                    <div class="timeline-content">
+                        <h3>Full Stack Development Intern (Django)</h3>
+                        <span class="company">TM Innovations · Edunet Foundation</span>
+                        <p>One-month intensive internship focused on full-stack development using Django framework. Built scalable web applications and contributed to backend logic integration.</p>
                     </div>
                 </div>
-
-                <h3 class="subsection-title mt-4">Certifications & Internships</h3>
-                <div class="internships-grid">
-                    <div class="card">
-                        <h4>Internships</h4>
-                        <ul>
-                            <li>One-month Internship at <strong>TM Innovations</strong> on full stack development
-                                (Django)</li>
-                            <li>4-week internship at <strong>Edunet Foundation</strong> on Foundations of AI</li>
-                        </ul>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-icon"><i class="fas fa-microchip"></i></div>
+                    <div class="timeline-content">
+                        <h3>Foundations of Artificial Intelligence Intern</h3>
+                        <span class="company">Edunet Foundation (4 weeks)</span>
+                        <p>Explored core AI principles, machine learning algorithms, and data preprocessing. Implemented hands-on projects demonstrating AI problem-solving.</p>
                     </div>
-                    <div class="card">
-                        <h4>Certifications</h4>
-                        <ul>
-                            <li>Artificial Intelligence at <strong>Infosys Springboard</strong></li>
-                            <li>Leadership Mindsets at <strong>LinkedIn Learning</strong></li>
-                            <li>Completed a course on <strong>Power BI</strong></li>
-                        </ul>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="timeline-content">
+                        <h3>B.Tech Artificial Intelligence & Data Science</h3>
+                        <span class="company">Nadar Saraswathi College of Engineering & Technology, Theni</span>
+                        <p>Expected 2027 · Current CGPA: 8.58 · Secured academic rank in Anna University examinations up to 4th semester.</p>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact section fade-in">
-            <div class="container text-center">
-                <h2 class="section-title" style="justify-content: center;">Get In Touch</h2>
-                <p class="contact-text">I am currently open to new opportunities. Whether you have a question or just
-                    want to collaborate on a project, I'll try my best to get back to you!</p>
-                <div class="contact-info">
-                    <a href="mailto:susmithasugumar05@gmail.com" class="contact-link"><i class="fas fa-envelope"></i>
-                        susmithasugumar05@gmail.com</a>
-                    <a href="tel:9043887060" class="contact-link"><i class="fas fa-phone"></i> +91 9043887060</a>
-                </div>
-                <div class="social-links">
-                    <a href="https://github.com/AIwithSusmitha" target="_blank" aria-label="GitHub"><i
-                            class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/susmithasugumar" target="_blank" aria-label="LinkedIn"><i
-                            class="fab fa-linkedin-in"></i></a>
-                </div>
-                
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-right">
+                <h2>Technical & Professional Skills</h2>
+                <div class="underline"></div>
             </div>
-        </section>
-    </main>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos="flip-left">
+                    <i class="fas fa-code"></i>
+                    <h3>Frontend & Core</h3>
+                    <ul>
+                        <li>HTML5, CSS3, JavaScript</li>
+                        <li>Responsive Design</li>
+                        <li>Django Framework</li>
+                    </ul>
+                </div>
+                <div class="skill-category" data-aos="flip-left" data-aos-delay="100">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Analytics & BI</h3>
+                    <ul>
+                        <li>Power BI Analytics</li>
+                        <li>Cognos Dashboard Dev</li>
+                        <li>Data Visualization</li>
+                    </ul>
+                </div>
+                <div class="skill-category" data-aos="flip-left" data-aos-delay="200">
+                    <i class="fas fa-brain"></i>
+                    <h3>AI & Algorithms</h3>
+                    <ul>
+                        <li>AI & ML Algorithms</li>
+                        <li>Python Fundamentals</li>
+                        <li>Problem Solving</li>
+                    </ul>
+                </div>
+                <div class="skill-category" data-aos="flip-left" data-aos-delay="300">
+                    <i class="fas fa-users"></i>
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Teamwork & Collaboration</li>
+                        <li>Time Management</li>
+                        <li>Active Listening</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Achievements & Certifications -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Achievements & Certifications</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card" data-aos="zoom-in">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Academic Rank</h3>
+                    <p>Secured academic rank in Anna University examinations within the college up to the 4th semester.</p>
+                </div>
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fab fa-ibm"></i>
+                    <h3>Introduction to Cognos Analytics</h3>
+                    <p>IBM certified — Dashboard development & business intelligence.</p>
+                </div>
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-certificate"></i>
+                    <h3>ServiceNow Micro-Certification</h3>
+                    <p>Welcome to ServiceNow — platform fundamentals and workflow automation.</p>
+                </div>
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fab fa-linkedin"></i>
+                    <h3>Leadership Mindsets</h3>
+                    <p>LinkedIn Learning — strategic leadership and growth mindset.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - Updated: Only contact info, no form -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Let's Connect</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-wrapper-single">
+                <div class="contact-info-centered" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-envelope-open-text contact-icon"></i>
+                    <h3>Get in touch</h3>
+                    <p>I'm open to new opportunities, collaborations, or a simple chat about AI and technology. Feel free to reach out through any of the channels below.</p>
+                    <ul class="contact-details-centered">
+                        <li><i class="fas fa-phone-alt"></i> <span>+91 9043887060</span></li>
+                        <li><i class="fas fa-envelope"></i> <span>susmithasugumar05@gmail.com</span></li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span>Bodinayakanur, Theni, India</span></li>
+                    </ul>
+                    <div class="contact-social-centered">
+                        <a href="https://github.com/AIwithSusmitha" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/susmithasugumar" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://aiwithsusmitha.github.io/Portfolio/" target="_blank"><i class="fas fa-globe"></i></a>
+                        <a href="mailto:susmithasugumar05@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+                    </div>
+                    <div class="availability-badge">
+                        <i class="fas fa-circle"></i> Available for opportunities
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer>
         <div class="container">
-            <p>Designed & Built by S. Susmitha</p>
-            <p style="font-size: 0.8rem; margin-top: 5px; opacity: 0.6;">I, hereby, declare that all the information
-                provided here is true to the best of my knowledge.</p>
+            <p>&copy; 2025 Susmitha Sugumar — AI & Data Science Portfolio. All rights reserved.</p>
         </div>
     </footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
-
 </html>
